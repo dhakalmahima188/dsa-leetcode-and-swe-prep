@@ -80,3 +80,10 @@ const sales = products.map(p => {
   return totalSales
 })
 log(sales)
+
+
+
+let data2 ={} ;
+data2.users= JSON.parse(JSON.stringify(data.users))
+data2.products = JSON.parse(JSON.stringify(data.products))
+log(data2)
