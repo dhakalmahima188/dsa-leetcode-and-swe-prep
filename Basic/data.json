@@ -1,0 +1,214 @@
+ {
+    "users": [
+      {
+        "id": 1,
+        "first_name": "Alice",
+        "last_name": "Smith",
+        "email": "alice.smith@example.com",
+        "is_active": true,
+        "roles": ["admin", "user"],
+        "address": {
+          "street": "123 Elm St",
+          "city": "Los Angeles",
+          "state": "CA",
+          "zip": "90001"
+        },
+        "created_at": "2022-01-20T12:30:00Z",
+        "updated_at": "2023-10-01T14:00:00Z"
+      },
+      {
+        "id": 2,
+        "first_name": "Bob",
+        "last_name": "Jones",
+        "email": "bob.jones@example.com",
+        "is_active": true,
+        "roles": ["user"],
+        "address": {
+          "street": "456 Oak St",
+          "city": "San Francisco",
+          "state": "CA",
+          "zip": "94110"
+        },
+        "created_at": "2022-04-10T08:20:00Z",
+        "updated_at": "2023-11-10T15:30:00Z"
+      },
+      {
+        "id": 3,
+        "first_name": "Charlie",
+        "last_name": "Brown",
+        "email": "charlie.brown@example.com",
+        "is_active": false,
+        "roles": ["user"],
+        "address": {
+          "street": "789 Pine St",
+          "city": "New York",
+          "state": "NY",
+          "zip": "10001"
+        },
+        "created_at": "2021-07-15T10:15:00Z",
+        "updated_at": "2022-12-12T09:30:00Z"
+      }
+    ],
+    "products": [
+      {
+        "id": 101,
+        "name": "Laptop",
+        "category": "Electronics",
+        "price": 1200.00,
+        "availability": true,
+        "specs": {
+          "processor": "Intel i9",
+          "ram": "32GB",
+          "storage": "1TB SSD",
+          "screen_size": "15.6 inches"
+        }
+      },
+      {
+        "id": 102,
+        "name": "Smartphone",
+        "category": "Electronics",
+        "price": 850.00,
+        "availability": true,
+        "specs": {
+          "processor": "Snapdragon 888",
+          "ram": "8GB",
+          "storage": "128GB",
+          "screen_size": "6.5 inches"
+        }
+      },
+      {
+        "id": 103,
+        "name": "Wireless Earbuds",
+        "category": "Accessories",
+        "price": 150.00,
+        "availability": true,
+        "specs": {
+          "type": "In-ear",
+          "battery_life": "12 hours",
+          "connectivity": "Bluetooth 5.0"
+        }
+      },
+      {
+        "id": 104,
+        "name": "Smartwatch",
+        "category": "Wearables",
+        "price": 250.00,
+        "availability": false,
+        "specs": {
+          "type": "Fitness Tracker",
+          "battery_life": "7 days",
+          "connectivity": "Bluetooth"
+        }
+      },
+      {
+        "id": 105,
+        "name": "Tablet",
+        "category": "Electronics",
+        "price": 450.00,
+        "availability": true,
+        "specs": {
+          "processor": "Apple A12 Bionic",
+          "ram": "4GB",
+          "storage": "64GB",
+          "screen_size": "10.2 inches"
+        }
+      }
+    ],
+    "orders": [
+      {
+        "order_id": "A001",
+        "user_id": 1,
+        "product_ids": [101, 102],
+        "total_price": 2050.00,
+        "order_date": "2023-10-01T14:30:00Z",
+        "status": "shipped",
+        "shipping_address": {
+          "street": "123 Elm St",
+          "city": "Los Angeles",
+          "state": "CA",
+          "zip": "90001"
+        }
+      },
+      {
+        "order_id": "A002",
+        "user_id": 2,
+        "product_ids": [103, 104],
+        "total_price": 400.00,
+        "order_date": "2023-10-05T09:00:00Z",
+        "status": "cancelled",
+        "shipping_address": {
+          "street": "456 Oak St",
+          "city": "San Francisco",
+          "state": "CA",
+          "zip": "94110"
+        }
+      },
+      {
+        "order_id": "A003",
+        "user_id": 3,
+        "product_ids": [105],
+        "total_price": 450.00,
+        "order_date": "2023-11-01T11:00:00Z",
+        "status": "shipped",
+        "shipping_address": {
+          "street": "789 Pine St",
+          "city": "New York",
+          "state": "NY",
+          "zip": "10001"
+        }
+      },
+      {
+        "order_id": "A004",
+        "user_id": 1,
+        "product_ids": [104],
+        "total_price": 250.00,
+        "order_date": "2023-11-02T13:45:00Z",
+        "status": "pending",
+        "shipping_address": {
+          "street": "123 Elm St",
+          "city": "Los Angeles",
+          "state": "CA",
+          "zip": "90001"
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "review_id": 501,
+        "product_id": 101,
+        "user_id": 1,
+        "rating": 5.0,
+        "comment": "Great laptop! Fast and smooth performance."
+      },
+      {
+        "review_id": 502,
+        "product_id": 101,
+        "user_id": 2,
+        "rating": 6.0,
+        "comment": "Good phone, but the battery could be better."
+      },
+      {
+        "review_id": 503,
+        "product_id": 103,
+        "user_id": 1,
+        "rating": 4.5,
+        "comment": "Great sound quality, but the fit could be better."
+      },
+      {
+        "review_id": 504,
+        "product_id": 105,
+        "user_id": 3,
+        "rating": 4.0,
+        "comment": "Nice tablet, but a bit slow for heavy apps."
+      }
+    ],
+    "analytics": {
+      "website_visits": 50234,
+      "active_users": 1562,
+      "total_sales": 92340.00,
+      "top_selling_product": "Laptop",
+      "average_order_value": 460.00
+    },
+    "status": "active"
+  }
+  

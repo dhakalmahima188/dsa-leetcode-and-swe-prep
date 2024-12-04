@@ -9,3 +9,7 @@ for (const a of arr){
 
 const newArr = arr.map((a)=>a+2)
 console.log(newArr)
+
+a=[]
+const sum = a.reduce((sum,acc)=> sum+acc,0)
+console.log(sum)
