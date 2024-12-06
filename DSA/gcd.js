@@ -6,13 +6,13 @@ const gcd = (a, b) => {
   return b == 0 ? a : gcd(b, a % b)
 }
 
+
 //console.log(gcd(n1,n2))
 //console.log(n1*n2/gcd(n1,n2))
 
-
 const isPrime = n => {
   let flag = true
-  if(n==1) return false
+  if (n == 1) return false
   for (i = 2; i < n; i++) {
     if (n % i == 0) flag = false
   }
@@ -27,7 +27,7 @@ const generatePrime = limit => {
   }
   return primes
 }
-prime = generatePrime(Math.max(n1,n2))
+prime = generatePrime(Math.max(n1, n2))
 
 const factor = n => {
   let factors = []
