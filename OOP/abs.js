@@ -26,8 +26,9 @@ const shape = function (x, y) {
     return "DONE";
   };
   this.draw = () => {
+    let closure_var = 5;
     privateFunc(1);
-    console.log("name", name);
+    console.log("closure_var", name, closure_var);
     return this.x * this.y;
   };
 };
