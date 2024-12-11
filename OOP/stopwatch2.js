@@ -35,7 +35,7 @@ const Stopwatch = function () {
   };
 };
 
-const sw = new Stopwatch();
+const sw = new Stopwatch(); 
 try {
   console.log(sw.start());
   console.log(sw.stop());

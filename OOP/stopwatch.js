@@ -38,6 +38,9 @@ const Stopwatch = function () {
 const sw = new Stopwatch();
 
 console.log(sw.start);
-console.log(sw.stop);
-console.log(sw.duration());
-console.log(sw.reset());
+setTimeout(() => {
+    sw.stop;
+    console.log(sw.duration());
+    console.log(sw.reset());
+},2000)
+
