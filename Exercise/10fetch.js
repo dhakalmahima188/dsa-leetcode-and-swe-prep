@@ -24,3 +24,22 @@ const newPromise = fetch("https://jsonplaceholder.typicode.com/todos/1").then(
     });
   }
 );
+
+let form = document.getElementById("dataform");
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const id = document.getElementById("id").value;
+  const userId = document.getElementById("userId").value;
+  const title = document.getElementById("title").value;
+  const postobj = { id, userId, title, completed: false };
+  console.log(postobj);
+  fetch("https://jsonplaceholder.typicode.com/posts", {
+    method: "POST",
+    body: JSON.stringify(postobj),
+    headers: {
+      "Content-type": "application/json; charset=UTF-8",
+    },
+  }).then((response) =>
+    response.json().then((json) => console.log("OutPut", json))
+  );
+});
