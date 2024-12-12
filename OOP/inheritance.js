@@ -7,6 +7,9 @@ class Vechile {
     console.log("This costs", this.wheel * 5);
     return this.wheel * 5;
   }
+  run() {
+    console.log("Running",this.name)
+  }
 }
 
 const car = new Vechile("mercedes", 4);
@@ -25,8 +28,13 @@ class Car extends Vechile {
   cost() {
     return super.cost();
   }
+  run() {
+    super.run()
+    console.log("I am running from child")
+  }
 }
 
 const mercedes = new Car("cyberTruck", "Tesla");
 mercedes.drive();
 console.log("what?", mercedes.cost());
+mercedes.run()
