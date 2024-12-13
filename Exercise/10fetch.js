@@ -1,4 +1,6 @@
 let mydoc = document.getElementById("data");
+let postdoc = document.getElementById('formdata')
+
 const newPromise = fetch("https://jsonplaceholder.typicode.com/todos/1").then(
   (response) => {
     //console.log(response);
@@ -40,6 +42,34 @@ form.addEventListener("submit", (event) => {
       "Content-type": "application/json; charset=UTF-8",
     },
   }).then((response) =>
-    response.json().then((json) => console.log("OutPut", json))
+    response
+      .json()
+      .then((json) => localStorage.setItem(json.userId, JSON.stringify(json)))
   );
 });
+
+console.log(
+  localStorage.length,
+  typeof localStorage,
+  Object.keys(localStorage)
+);
+
+for (let key in localStorage) {
+  if (Object.keys(localStorage).includes(key)) {
+    const data = JSON.parse(localStorage[key]);
+    console.log(key, data,data.userId,data.title);
+
+    const list = document.createElement("ul");
+
+    const userIdItem = document.createElement("li");
+    const titleItem = document.createElement("li");
+
+    userIdItem.textContent = `User Id : ${data.userId}`;
+    titleItem.textContent = `Title : ${data.title}`;
+
+    list.appendChild(userIdItem);
+    list.appendChild(titleItem);
+
+    postdoc.appendChild(list);
+  }
+}
