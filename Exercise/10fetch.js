@@ -1,5 +1,5 @@
 let mydoc = document.getElementById("data");
-let postdoc = document.getElementById('formdata')
+let postdoc = document.getElementById("formdata");
 
 const newPromise = fetch("https://jsonplaceholder.typicode.com/todos/1").then(
   (response) => {
@@ -57,7 +57,7 @@ console.log(
 for (let key in localStorage) {
   if (Object.keys(localStorage).includes(key)) {
     const data = JSON.parse(localStorage[key]);
-    console.log(key, data,data.userId,data.title);
+    console.log(key, data, data.userId, data.title);
 
     const list = document.createElement("ul");
 
