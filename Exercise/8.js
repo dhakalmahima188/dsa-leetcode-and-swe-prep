@@ -15,3 +15,15 @@ btn2.addEventListener("click", () => {
 btn3.addEventListener("click", () => {
   alert("Button3 Clicked");
 });
+
+document.getElementById("myButton").addEventListener("click", function (event) {
+  console.log(
+    "Button clicked!",
+    event.type,
+    event.target,
+    event.pageX,
+    event.pageY
+  );
+
+  event.preventDefault();
+});

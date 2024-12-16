@@ -6,7 +6,7 @@ doc.addEventListener("submit", (e) => {
   e.preventDefault();
   bookmarkName = document.getElementById("name").value;
   bookmarkURL = document.getElementById("url").value;
-  console.log(bookmarkName, bookmarkURL, bookmarks);
+
   bookmarks.push({
     bookmarkName,
     bookmarkURL,
@@ -14,13 +14,11 @@ doc.addEventListener("submit", (e) => {
   document.getElementById("name").value = "";
   document.getElementById("url").value = "";
   localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
-  console.log(localStorage.getItem("bookmarks"));
 });
 
 ul = document.createElement("ul");
 
 bookmarks.forEach((bookmark) => {
-  console.log(bookmark);
   li = document.createElement("li");
   a = document.createElement("a");
   a.textContent = bookmark.bookmarkName;
