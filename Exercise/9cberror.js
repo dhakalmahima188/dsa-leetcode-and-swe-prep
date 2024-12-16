@@ -1,5 +1,5 @@
 const func = (value, cb) => {
-  if (value == 2) cb(null,value + 2);
+  if (value == 2) cb(null, value + 2);
   else cb(new Error("Failed"));
 };
 
