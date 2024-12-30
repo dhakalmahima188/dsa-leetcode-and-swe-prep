@@ -16,7 +16,7 @@ const AssignprototypeObj = {
     return true;
   },
 };
-ClassObj.prototype = Object.create(prototypeObj);
+ClassObj.prototype.p1 = prototypeObj.p1;
 const ranobj = Object.create(prototypeObj);
 console.log(ranobj.p1());
 
@@ -27,7 +27,10 @@ Object.assign(ClassObj.prototype, AssignprototypeObj);
 const inhertiedProt = Object.create(prototypeObj);
 
 console.log(
-  "HERE",
+  "LOGS",
+  Object.hasOwn(obj, "id"),
+  Object.hasOwn(obj, "display"),
+  Object.hasOwn(obj, "p1"),
 
   obj.p2(),
   obj.p1(),
