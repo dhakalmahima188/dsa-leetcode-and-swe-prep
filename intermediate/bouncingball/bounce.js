@@ -34,7 +34,6 @@ class Ball {
   }
 
   update() {
-    console.log("Updating", this.x, this.y, this.velX, this.velY);
     if (this.x >= canvasWidth - this.size) {
       this.velX = -Math.abs(this.velX);
     }
@@ -50,6 +49,23 @@ class Ball {
 
     this.x += this.velX;
     this.y += this.velY;
+  }
+  collisionDetect() {
+    for (const ball of balls) {
+      if (this != ball) {
+        const dx = Math.abs(this.x - ball.x),
+          dy = Math.abs(this.y - ball.y),
+          distance = Math.sqrt(dx * dx + dy * dy);
+        if (distance < this.size + ball.size) {
+          ball.color = randomRGB(
+            randomNum(0, 255),
+            randomNum(0, 255),
+            randomNum(0, 255)
+          );
+          this.color = ball.color;
+        }
+      }
+    }
   }
 }
 
@@ -75,6 +91,7 @@ function loop() {
   balls.forEach((ball) => {
     ball.draw();
     ball.update();
+    ball.collisionDetect();
   });
   requestAnimationFrame(loop);
 }
