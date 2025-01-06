@@ -2,44 +2,48 @@
 @tailwind components;
 @tailwind utilities;
 
-
-.container{
-    color : blue;
-    display : flex;
-    border: 1px solid black;
-    justify-content: center;
-    padding :30px;
-    align-items: flex-end;
-    flex-wrap: wrap;
-    width:2000px
+.container {
+  color: blue;
+  display: flex;
+  flex-wrap: wrap;
+  border: 1px solid black;
+  justify-content: center;
+  padding: 30px;
+  align-items: flex-end;
+  /* width: 50%; */
+  font-size: 50px;
 }
 
-.item{
-    /* flex-grow: 1;
+.item {
+  /* flex-grow: 1;
     flex-shrink:1; */
-    
-    border : 1px solid black ;
-    padding : 10px;
-    margin : 10px;
+  font-size: 0.2em;
+  border: 1px solid black;
+  padding: 10px;
+  margin: 10px;
 }
 
-.special{
-     flex-grow: 1;
-  
-
+.special {
+  flex-grow: 1;
 }
 
-.container2{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border: 1px solid red;
-    height: 200px
+.container2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: top;
+  border: 1px solid red;
+  height: 200px;
 }
 
-.item2{
-     border : 1px solid black ;
-    padding : 10px;
-    margin : 10px;
+.item2 {
+  border: 1px solid black;
+  padding: 10px;
+  margin: 10px;
+}
 
+@media (max-width: 1000px) {
+  .container {
+    font-size: 30px;
+    background-color: green;
+  }
 }
