@@ -1,3 +1,45 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+
+.container{
+    color : blue;
+    display : flex;
+    border: 1px solid black;
+    justify-content: center;
+    padding :30px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    width:2000px
+}
+
+.item{
+    /* flex-grow: 1;
+    flex-shrink:1; */
+    
+    border : 1px solid black ;
+    padding : 10px;
+    margin : 10px;
+}
+
+.special{
+     flex-grow: 1;
+  
+
+}
+
+.container2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid red;
+    height: 200px
+}
+
+.item2{
+     border : 1px solid black ;
+    padding : 10px;
+    margin : 10px;
+
+}
