@@ -12,4 +12,4 @@ var longestCommonPrefix = function (strs) {
     }
   }
 };
-console.log(longestCommonPrefix(strs));
+console.log(longestCommonPrefix(strs)); //esko ans fl
