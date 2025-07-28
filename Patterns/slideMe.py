@@ -1,7 +1,3 @@
-testObj ={
-    id : "01"
-}
-print((id in testObj))
 
 def LongestString(str):
     left = 0
